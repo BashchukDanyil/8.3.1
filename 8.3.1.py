@@ -46,7 +46,6 @@ def func_e(x, n):
             current_x -= (x ** i) / factorial(i)
         else:
             current_x += (x ** i) / factorial(i)
-
     return current_x
 
 
